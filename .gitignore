@@ -1,0 +1,11 @@
+# Tolak semua berkas, lalu izinkan satu per satu.
+# status.json (riwayat tayang), wallpaper.png, cache, dan berkas lain tidak akan ikut ter-push.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/buat_wallpaper.py
+!/jalankan.vbs
+!/pasang-jadwal.ps1
+!/kutipan.txt
+!/contoh.png
